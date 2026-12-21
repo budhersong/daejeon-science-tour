@@ -6,3 +6,11 @@ pnpm-lock.yaml
 package-lock.json
 bun.lock
 routeTree.gen.ts
+site-assets
+/index.html
+/404.html
+/create
+/planner
+/review
+/saved
+/trip-mode

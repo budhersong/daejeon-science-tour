@@ -27,3 +27,13 @@ npm run dev
 - TypeScript
 - React
 - Tailwind CSS
+
+## GitHub Pages 배포
+
+https://budhersong.github.io/daejeon-science-tour/ 는 `main` 브랜치 최상위의 정적 파일(`index.html`, `site-assets/` 등)을 보여줍니다.
+`src`를 고친 뒤에는 아래를 실행하고 변경분을 커밋·푸시해야 사이트에 반영됩니다.
+
+```sh
+npm install
+npm run build:pages
+```

@@ -2,7 +2,7 @@ import { toast } from "sonner";
 import { encodeShare, tripText } from "@/lib/trip";
 
 export function shareUrl(prefs: Parameters<typeof encodeShare>[0]["prefs"], days: string[][]) {
-  return `${location.origin}/planner?t=${encodeShare({ prefs, days })}`;
+  return `${location.origin}${import.meta.env.BASE_URL}planner?t=${encodeShare({ prefs, days })}`;
 }
 export async function shareTrip(name: string, prefs: Parameters<typeof encodeShare>[0]["prefs"], days: string[][]) {
   const url = shareUrl(prefs, days);
