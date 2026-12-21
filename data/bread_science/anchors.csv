@@ -1,0 +1,5 @@
+﻿name,lat,lon,coord_source,source,id,district,address
+성심당 본점,36.32774,127.42724,https://place.reopt.ai/places/daejeon-seongsimdang-main,https://sungsimdang.co.kr/31/15,MAIN,중구,대전광역시 중구 대종로480번길 15
+성심당 대전역점,36.33216,127.4336,https://daejeon.ferrorium.com/p/cafe/36731468,https://sungsimdang.co.kr/31/19,STATION,동구,대전광역시 동구 중앙로 215
+성심당 DCC점,36.375285,127.392245,https://www.kotourlive.com/ko/travel-guide/daejeon/sungsimdang-dcc-branch,https://sungsimdang.co.kr/31/17,DCC,유성구,대전광역시 유성구 엑스포로 107
+성심당 롯데백화점 대전점,36.3406431,127.3895429,https://82rg.com/nearby/restaurant/217601,https://sungsimdang.co.kr/31/18,LOTTE,서구,대전광역시 서구 계룡로 598
